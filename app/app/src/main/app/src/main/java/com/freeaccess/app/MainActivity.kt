@@ -1,4 +1,4 @@
-package ru.freeaccess.app
+package com.freeaccess.app
 
 import android.app.Activity
 import android.content.Intent
